@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/kristo-ray/static/css/main.852484f9.css",
-    "main.js": "/kristo-ray/static/js/main.474e139e.js",
+    "main.js": "/kristo-ray/static/js/main.e8311b56.js",
     "index.html": "/kristo-ray/index.html",
     "main.852484f9.css.map": "/kristo-ray/static/css/main.852484f9.css.map",
-    "main.474e139e.js.map": "/kristo-ray/static/js/main.474e139e.js.map"
+    "main.e8311b56.js.map": "/kristo-ray/static/js/main.e8311b56.js.map"
   },
   "entrypoints": [
     "static/css/main.852484f9.css",
-    "static/js/main.474e139e.js"
+    "static/js/main.e8311b56.js"
   ]
 }
